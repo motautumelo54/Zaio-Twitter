@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="logo">
+                <i class="fab fa-twitter"></i>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="#"><i class="fas fa-hashtag"></i> Explore</a>
+                <a href="#"><i class="far fa-bell"></i> Notifications</a>
+                <a href="#"><i class="far fa-envelope"></i> Messages</a>
+                <a href="#"><i class="far fa-bookmark"></i> Bookmarks</a>
+                <a href="#"><i class="far fa-list-alt"></i> Lists</a>
+                <a href="#"><i class="far fa-user"></i> Profile</a>
+                <a href="#"><i class="fas fa-ellipsis-h"></i> More</a>
+            </nav>
+            <button class="tweet-button">Tweet</button>
+            <div class="user-profile">
+                <img src="assets/Low_Net_DA29429-001.jpg" alt="Profile">
+                <div class="user-info">
+                    <strong>Tumelo Dev</strong>
+                    <span>@tumelodev</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Profile Header -->
+            <header class="profile-header">
+                <button class="back-button"><i class="fas fa-arrow-left"></i></button>
+                <div class="profile-info">
+                    <h1>Tumelo Developer</h1>
+                    <p>1,024 Tweets</p>
+                </div>
+            </header>
+
+            <!-- Banner and Profile Pic -->
+            <div class="banner"></div>
+            <div class="profile-pic-container">
+                <img src="assets/Low_Net_DA29429-001.jpg" alt="Profile" class="profile-pic">
+                <button class="edit-profile">Edit profile</button>
+            </div>
+
+            <!-- Profile Info -->
+            <section class="profile-info-section">
+                <h2>Tumelo Developer</h2>
+                <p class="username">@tumelodev</p>
+                <p class="bio">Frontend Developer | React Specialist | Building beautiful web experiences</p>
+                
+                <div class="profile-meta">
+                    <span><i class="fas fa-map-marker-alt"></i> Johanessburg</span>
+                    <span><i class="fas fa-link"></i> <a href="#">tumelodev.com</a></span>
+                    <span><i class="far fa-calendar"></i> Joined June 2018</span>
+                </div>
+                
+                <div class="follow-stats">
+                    <span><strong>542</strong> Following</span>
+                    <span><strong>12.8K</strong> Followers</span>
+                </div>
+            </section>
+
+            <!-- Tabs -->
+            <nav class="profile-tabs">
+                <a href="#" class="active">Tweets</a>
+                <a href="#">Replies</a>
+                <a href="#">Media</a>
+                <a href="#">Likes</a>
+            </nav>
+
+            <!-- Tweets -->
+            <div class="tweets">
+                <div class="tweet">
+                    <img src="assets/Low_Net_DA29429-001.jpg" alt="Profile" class="tweet-pic">
+                    <div class="tweet-content">
+                        <div class="tweet-header">
+                            <span class="name">Tumelo Developer</span>
+                            <span class="handle">@tumelodev · 2h</span>
+                        </div>
+                        <p>Just launched my new portfolio! Check it out and let me know what you think! #webdev</p>
+                        <div class="tweet-actions">
+                            <button><i class="far fa-comment"></i> 24</button>
+                            <button><i class="fas fa-retweet"></i> 142</button>
+                            <button><i class="far fa-heart"></i> 892</button>
+                            <button><i class="fas fa-share"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search Twitter">
+            </div>
+            
+            <div class="trending-section">
+                <h3>What's happening</h3>
+                <div class="trend">
+                    <span class="category">Technology · Trending</span>
+                    <h4>#WebDevelopment</h4>
+                    <span class="tweet-count">25.4K Tweets</span>
+                </div>
+                <a href="#" class="show-more">Show more</a>
+            </div>
+            
+            <div class="who-to-follow">
+                <h3>Who to follow</h3>
+                <div class="user">
+                    <img src="assets/Low_Net_DS75702-049.jpg" alt="Profile">
+                    <div class="user-info">
+                        <strong>React</strong>
+                        <span>@reactjs</span>
+                    </div>
+                    <button class="follow-button">Follow</button>
+                </div>
+                <a href="#" class="show-more">Show more</a>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>

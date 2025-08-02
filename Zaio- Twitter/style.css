@@ -1,0 +1,479 @@
+:root {
+    --twitter-blue: #1DA1F2;
+    --twitter-dark: #14171A;
+    --twitter-gray: #657786;
+    --twitter-light-gray: #AAB8C2;
+    --twitter-extra-light: #E1E8ED;
+    --twitter-white: #FFFFFF;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--twitter-white);
+    color: var(--twitter-dark);
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    max-width: 1265px;
+    margin: 0 auto;
+}
+
+/* Left Sidebar */
+.left-sidebar {
+    width: 250px;
+    padding: 10px;
+    border-right: 1px solid var(--twitter-extra-light);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 28px;
+    color: var(--twitter-blue);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.main-nav {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.main-nav a {
+    padding: 12px;
+    margin: 4px 0;
+    border-radius: 50px;
+    font-weight: 700;
+    color: var(--twitter-dark);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.main-nav a i {
+    margin-right: 15px;
+    font-size: 24px;
+}
+
+.main-nav a.active {
+    color: var(--twitter-blue);
+}
+
+.main-nav a:hover {
+    background-color: rgba(29, 161, 242, 0.1);
+    color: var(--twitter-blue);
+}
+
+.tweet-button {
+    background-color: var(--twitter-blue);
+    color: var(--twitter-white);
+    border: none;
+    padding: 15px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.tweet-button:hover {
+    background-color: #1a8cd8;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-top: auto;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.user-profile:hover {
+    background-color: var(--twitter-extra-light);
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-info span {
+    color: var(--twitter-gray);
+    font-size: 14px;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    max-width: 600px;
+    border-right: 1px solid var(--twitter-extra-light);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid var(--twitter-extra-light);
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    z-index: 10;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.profile-info h1 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.profile-info p {
+    color: var(--twitter-gray);
+    font-size: 13px;
+}
+
+.banner {
+    height: 200px;
+    background-color: var(--twitter-extra-light);
+}
+
+.profile-pic-container {
+    padding: 0 15px;
+    position: relative;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid var(--twitter-white);
+    position: absolute;
+    top: -60px;
+}
+
+.edit-profile {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    padding: 8px 15px;
+    border: 1px solid var(--twitter-light-gray);
+    border-radius: 50px;
+    background: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.edit-profile:hover {
+    background-color: rgba(29, 161, 242, 0.1);
+    border-color: var(--twitter-blue);
+    color: var(--twitter-blue);
+}
+
+.profile-info-section {
+    padding: 70px 15px 15px;
+}
+
+.profile-info-section h2 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.username {
+    color: var(--twitter-gray);
+    margin: 5px 0;
+}
+
+.bio {
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.profile-meta {
+    color: var(--twitter-gray);
+    margin: 15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.profile-meta i {
+    margin-right: 5px;
+}
+
+.profile-meta a {
+    color: var(--twitter-blue);
+    text-decoration: none;
+}
+
+.follow-stats {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+.follow-stats strong {
+    color: var(--twitter-dark);
+}
+
+.profile-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--twitter-extra-light);
+}
+
+.profile-tabs a {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    font-weight: 700;
+    color: var(--twitter-gray);
+    text-decoration: none;
+}
+
+.profile-tabs a.active {
+    color: var(--twitter-blue);
+    border-bottom: 3px solid var(--twitter-blue);
+}
+
+.tweets {
+    padding: 10px;
+}
+
+.tweet {
+    display: flex;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--twitter-extra-light);
+}
+
+.tweet-pic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.tweet-content {
+    flex: 1;
+}
+
+.tweet-header {
+    margin-bottom: 5px;
+}
+
+.name {
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.handle {
+    color: var(--twitter-gray);
+}
+
+.tweet-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: var(--twitter-gray);
+}
+
+.tweet-actions button {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.tweet-actions button:hover {
+    color: var(--twitter-blue);
+}
+
+/* Right Sidebar */
+.right-sidebar {
+    width: 350px;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.search-box {
+    background-color: var(--twitter-extra-light);
+    border-radius: 50px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.search-box i {
+    color: var(--twitter-gray);
+    margin-right: 10px;
+}
+
+.search-box input {
+    background: none;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 100%;
+}
+
+.trending-section, .who-to-follow {
+    background-color: #F7F9F9;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.trending-section h3, .who-to-follow h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.trend {
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.trend:hover {
+    background-color: #EFF1F1;
+}
+
+.category {
+    color: var(--twitter-gray);
+    font-size: 13px;
+}
+
+.trend h4 {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.tweet-count {
+    color: var(--twitter-gray);
+    font-size: 13px;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.user:hover {
+    background-color: #EFF1F1;
+}
+
+.user img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.user-info span {
+    color: var(--twitter-gray);
+    font-size: 14px;
+}
+
+.follow-button {
+    background: none;
+    border: 1px solid var(--twitter-blue);
+    color: var(--twitter-blue);
+    font-weight: 700;
+    padding: 8px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.follow-button:hover {
+    background-color: rgba(29, 161, 242, 0.1);
+}
+
+.show-more {
+    color: var(--twitter-blue);
+    text-decoration: none;
+    font-size: 15px;
+    display: block;
+    padding: 15px 0 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .right-sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-sidebar {
+        width: 80px;
+    }
+    .main-nav a span {
+        display: none;
+    }
+    .main-nav a i {
+        margin-right: 0;
+        font-size: 20px;
+    }
+    .tweet-button {
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .tweet-button span {
+        display: none;
+    }
+    .user-profile .user-info {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .left-sidebar {
+        display: none;
+    }
+    .main-content {
+        border-right: none;
+    }
+}
